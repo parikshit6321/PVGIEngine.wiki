@@ -13,4 +13,4 @@
 * Two bounces of diffuse GI using cone tracing for every cell in a spherical harmonic grid and sampling SH grid using per-pixel normal (0.35 ms).
 * Anti-aliasing using FXAA.
 
-![](https://drive.google.com/open?id=1pX93hzF5EjdKhWUqnTqgFdsOwgIyCmRn)
+![Screenshot 1](https://drive.google.com/open?id=1pX93hzF5EjdKhWUqnTqgFdsOwgIyCmRn)
